@@ -1,0 +1,29 @@
+Palindrome Number 97
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int original = n;
+        int rev = 0;
+        if(n < 0){
+            n *= -1;
+        }
+        while(n!=0){
+            int last = n % 10;
+            rev = rev * 10 + last;
+            n = n / 10;
+        }
+        if(original == rev ) {
+            System.out.println("true");
+        }
+        else{
+            System.out.println("false");
+        }
+
+    }
+}

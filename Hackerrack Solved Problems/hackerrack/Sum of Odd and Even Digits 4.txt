@@ -1,0 +1,31 @@
+Sum of Odd and Even Digits 4
+
+import java.io.*;
+import java.util.*;
+import java.util.Scanner;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int last = 0;
+        n = Math.abs(n);
+        int even = 0;
+        int odd = 0;
+        while(n!=0){
+            last = n % 10;
+            if(last % 2 == 0) {
+                even = even + last;
+            }
+            else {
+                odd = odd + last;
+            }
+            n = n / 10;
+            
+        }
+        System.out.print(odd + " ");
+        System.out.print(even + " ");
+            
+        }
+}
